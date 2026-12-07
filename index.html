@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <title>ICT Club Checker | Candidate Verification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="school-strip" aria-label="Class and date">
+    <span>ICT Club · Candidate Check</span>
+    <span>Drill 2</span>
+  </header>
+
+  <main>
+    <div class="signal" aria-hidden="true"></div>
+    <h1>ICT Club Checker</h1>
+    <p class="subtitle">Candidate Verification System</p>
+
+    <form class="checker" onsubmit="return false" aria-label="Candidate name form">
+      <label for="FIRST-NAME">First name</label>
+      <input
+        id="FIRST-NAME"
+        type="text"
+        placeholder="Enter your first name"
+        autocomplete="given-name"
+        required
+      >
+
+      <label for="LAST-NAME">Last name</label>
+      <input
+        id="LAST-NAME"
+        type="text"
+        placeholder="Enter your last name"
+        autocomplete="family-name"
+        required
+      >
+
+      <button type="button" py-click="check_candidate">Enter</button>
+    </form>
+
+    <div id="result" role="status" aria-live="polite"></div>
+    <script type="py" src="main.py"></script>
+  </main>
+</body>
+</html>
